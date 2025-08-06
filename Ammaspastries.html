@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+         body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+        
+          #header{
+            border: 2px solid rgb(235, 91, 39);
+            background-color: rgb(242, 102, 51);
+            color: white;
+            font-size: 20px;
+            list-style: none;
+            padding-left: 0px;
+            display: flex;
+            justify-content: space-evenly;
+            height: 50px;
+            width:1000px ;
+            text-align: center;
+            padding: 40px;
+            border-radius: 20px;
+          }
+         
+          #cake1{
+            border: 2px solid white;
+            display: flex;
+            justify-content:space-evenly;
+            /* flex-direction: column; */
+            width:1000px ;
+          }
+          #cake2{
+            display: grid;
+            grid-template-rows:600px ;
+            grid-template-columns: 600px ; 
+            /* grid-column-gap: 10px; */
+            margin-bottom: 0; 
+            
+         
+          }
+          #large{
+            grid-row-start: 1 ;
+            grid-row-end: 2;
+            grid-column-start: 1;
+            grid-column-end: 2;
+          }
+          #small{
+            grid-row-start: 1 ;
+            grid-row-end: 2;
+            grid-column-start: 2;
+            grid-column-end: 3;
+          }
+
+          #small>p{
+            padding-top: 50px;
+            text-align: center;
+        }
+          .input{
+            border: 2px solid red;
+            background-color:orangered ;
+            color: white;
+            border-radius: 20px;
+            font-size: 15px;
+            width:100px;
+            padding: 10px;
+        }
+        #cake3{
+            border: 2px solid white;
+            display: flex;
+            justify-content:space-evenly;
+          padding-top: 40px;
+            width:1000px ;
+          }
+          #cake3{
+            display: grid;
+            grid-template-rows:200px 200px 200px ;
+            grid-template-columns:300px 300px 300px ;
+            grid-row-gap: 10px;
+            grid-column-gap: 10px;
+            font-size: 20px;
+            color: white;
+
+        }
+        #grid1{
+            border: 2px solid red;
+            background-color: orangered;
+            border-radius: 10px;
+            grid-row:1/2 ;
+            grid-column:1/2 ;
+            display: flex;
+        }
+        #grid2{
+            border: 2px solid red;
+            background-color: orangered;
+            border-radius: 10px;
+            grid-row:1/2 ;
+            grid-column:2/3 ;
+            display: flex;
+
+        }
+        #grid3{
+            border: 2px solid red;
+            background-color: orangered;
+            border-radius: 10px;
+            grid-row:1/2 ;
+            grid-column:3/4;
+            display: flex;
+        }
+        #grid4{
+            border: 2px solid red;
+            background-color: orangered;
+            border-radius: 10px;
+            grid-row:2/3 ;
+            grid-column:1/2 ;
+            display: flex;
+        }
+        #grid5{
+            border: 2px solid red;
+            background-color: orangered;
+            border-radius: 10px;
+            grid-row:2/3 ;
+            grid-column:2/3;
+            display: flex;
+
+        }
+        #grid6{
+            border: 2px solid red;
+            background-color: orangered;
+            border-radius: 10px;
+            grid-row:2/3 ;
+            grid-column:3/4;
+            display: flex;
+
+        }
+        #grid7{
+            border: 2px solid red;
+            background-color: orangered;
+            border-radius: 10px;
+            grid-row:3/4 ;
+            grid-column:1/2;
+            display: flex;
+
+        }
+        #grid8{
+            border: 2px solid red;
+            background-color: orangered;
+            border-radius: 10px;
+            grid-row:3/4 ;
+            grid-column:2/3;
+            display: flex;
+
+        }
+        #grid9{
+            border: 2px solid red;
+            background-color: orangered;
+            border-radius: 10px;
+            grid-row:3/4 ;
+            grid-column:3/4;
+            display: flex;
+        }
+        #cake4{
+          /* border: 2px solid orangered; */
+          display: flex;
+          justify-content: space-evenly;
+          width:1000px ;
+          padding: 30px;
+        }
+        #cake5{
+            display: grid;
+            grid-template-rows:200px 200px 200px ;
+            grid-template-columns:300px 300px 300px ;
+            grid-row-gap: 10px;
+            grid-column-gap: 10px;
+            font-size: 20px;
+            color: white;
+        }
+        #grid11{
+            border: 2px solid red;
+            background-color: orangered;
+            border-radius: 10px;
+            grid-row:1/2 ;
+            grid-column:1/2 ;
+            display: flex;
+        }
+        #grid22{
+            border: 2px solid red;
+            background-color: orangered;
+            border-radius: 10px;
+            grid-row:1/2 ;
+            grid-column:2/3 ;
+            display: flex;
+
+        }
+        #grid33{
+            border: 2px solid red;
+            background-color: orangered;
+            border-radius: 10px;
+            grid-row:1/4 ;
+            grid-column:3/4;
+            display: flex;
+        }
+        #grid44{
+            border: 2px solid red;
+            background-color: orangered;
+            border-radius: 10px;
+            grid-row:2/3 ;
+            grid-column:1/2 ;
+            display: flex;
+        }
+        #grid55{
+            border: 2px solid red;
+            background-color: orangered;
+            border-radius: 10px;
+            grid-row:2/3 ;
+            grid-column:2/3;
+            display: flex;
+
+        }
+        #grid66{
+            border: 2px solid red;
+            background-color: orangered;
+            border-radius: 10px;
+            grid-row:3/4 ;
+            grid-column:1/2;
+            display: flex;
+
+        }
+        #grid77{
+            border: 2px solid red;
+            background-color: orangered;
+            border-radius: 10px;
+            grid-row:3/4 ;
+            grid-column:2/3;
+            display: flex;
+
+        }
+    </style>
+</head>
+<body>
+    <ul id="header">
+        <li>Cakes &pastries</li>
+        <li>ThemeCakes</li>
+        <li>PhotoCake</li>
+        <li>Snacks</li>
+        <li>Desser</li>
+        <li>About Us</li>
+        <li>🛒</li>
+    </ul>
+    <h1>Home Delivery  Available 45 Mins to 1 Hour! 8.30 AM – 9.30 PM </h1>
+   <div id="cake1">
+        <div >
+            <img height="50px" width="50px" src="https://cdn.pixabay.com/photo/2023/09/04/20/39/cake-8233676_1280.jpg" alt="">
+            <span>Red Velvet</span>
+        </div>
+        <div>
+            <img height="50px" width="50px" src="https://cdn.pixabay.com/photo/2016/11/22/18/52/cake-1850011_640.jpg" alt="">
+            <p>Six Wonders</p>
+        </div>
+        <div>
+            <img height="50px" width="50px" src="https://cdn.pixabay.com/photo/2017/01/11/11/33/cake-1971552_640.jpg" alt="">
+            <p>Fruit Forest</p>
+        </div>
+        <div>
+            <img height="50px" width="50px" src="https://cdn.pixabay.com/photo/2016/03/27/22/38/cake-1284548_640.jpg" alt="">
+            <p>Pure Chocolate</p>
+        </div>
+        <div>
+            <img height="50px" width="50px" src="https://cdn.pixabay.com/photo/2021/05/24/13/15/cake-6279252_640.jpg" alt="">
+            <p>Pineapple Pastry</p>
+        </div>
+        <div>
+            <img height="50px" width="50px" src="https://cdn.pixabay.com/photo/2023/04/24/16/50/cake-7948556_640.jpg" alt="">
+            <p>Celebration </p>
+        </div>
+        <div>
+            <img height="50px" width="50px"  src="https://cdn.pixabay.com/photo/2016/11/23/14/37/baked-goods-1853261_640.jpg" alt="">
+            <p>Black Forest</p>
+        </div>
+        <div>
+            <img height="50px" width="50px" src="https://cdn.pixabay.com/photo/2017/09/19/08/52/pancake-2764589_640.jpg" alt="">
+            <p>Rasmali</p>
+        </div>
+   </div>
+   <div id="cake2">
+        <div id="large">
+            <img height="600px" width="600px" src="https://cdn.pixabay.com/photo/2016/10/27/22/12/cakes-1776661_640.jpg" alt="">
+        </div>
+        <div id="small">
+            <img height="400px" width="200px" src="https://cdn.pixabay.com/photo/2018/09/11/11/47/cake-3669245_1280.jpg" alt="">
+            <p>PhotoCake <br>Memories On Pastires</p>
+        </div>
+   </div>
+    <h1>What's New ?</h1>
+    <div id="buttons">
+    <input class="input" type="text" name="" value="Rich plum cake">
+    <input class="input" type="text" name="" value="croisent">
+    <input class="input" type="text" name="" value="Rusk">
+    <input class="input" type="text" name="" value="single Pcs">
+    <input class="input" type="text" name="" value="Dessarts">
+    <input class="input" type="text" name="" value="Dessarts">
+    </div>
+    <div id="cake3">
+        <div id="grid1" >
+            <img height="100px" width="100px" src="https://cdn.pixabay.com/photo/2023/09/04/20/39/cake-8233676_1280.jpg" alt="">
+            <p>Red Velvet</p>
+        </div>
+        <div id="grid2">
+            <img height="100px" width="100px" src="https://cdn.pixabay.com/photo/2016/11/22/18/52/cake-1850011_640.jpg" alt="">
+            <p>Six Wonders</p>
+        </div>
+        <div id="grid3">
+            <img height="100px" width="100px" src="https://cdn.pixabay.com/photo/2017/01/11/11/33/cake-1971552_640.jpg" alt="">
+            <p>Fruit Forest</p>
+        </div>
+        <div id="grid4" >
+            <img height="100px" width="100px" src="https://cdn.pixabay.com/photo/2016/03/27/22/38/cake-1284548_640.jpg" alt="">
+            <p>Pure Chocolate</p>
+        </div>
+        <div id="grid5">
+            <img height="100px" width="100px" src="https://cdn.pixabay.com/photo/2021/05/24/13/15/cake-6279252_640.jpg" alt="">
+            <p>Pineapple Pastry</p>
+        </div>
+        <div id="grid6">
+            <img height="100px" width="100px" src="https://cdn.pixabay.com/photo/2023/04/24/16/50/cake-7948556_640.jpg" alt="">
+            <p>Celebration </p>
+        </div>
+        <div id="grid7">
+            <img height="100px" width="100px"  src="https://cdn.pixabay.com/photo/2016/11/23/14/37/baked-goods-1853261_640.jpg" alt="">
+            <p>Black Forest</p>
+        </div>
+        <div id="grid8">
+            <img height="100px" width="100px" src="https://cdn.pixabay.com/photo/2017/09/19/08/52/pancake-2764589_640.jpg" alt="">
+            <p>Rasmali</p>
+        </div>
+        <div id="grid9">
+            <img height="100px" width="100px" src="https://cdn.pixabay.com/photo/2017/09/19/08/52/pancake-2764589_640.jpg" alt="">
+            <p>Rasmali</p>
+        </div>
+   </div>
+   <div id="cake4">
+    <div >
+        <img height="50px" width="50px" src="https://cdn.pixabay.com/photo/2023/09/04/20/39/cake-8233676_1280.jpg" alt="">
+        <p>Red Velvet</p>
+    </div>
+    <div>
+        <img height="50px" width="50px" src="https://cdn.pixabay.com/photo/2016/11/22/18/52/cake-1850011_640.jpg" alt="">
+        <p>Six Wonders</p>
+    </div>
+    <div>
+        <img height="50px" width="50px" src="https://cdn.pixabay.com/photo/2017/01/11/11/33/cake-1971552_640.jpg" alt="">
+        <p>Fruit Forest</p>
+    </div>
+    <div>
+        <img height="50px" width="50px" src="https://cdn.pixabay.com/photo/2016/03/27/22/38/cake-1284548_640.jpg" alt="">
+        <p>Pure Chocolate</p>
+    </div>
+    <div>
+        <img height="50px" width="50px" src="https://cdn.pixabay.com/photo/2021/05/24/13/15/cake-6279252_640.jpg" alt="">
+        <p>Pineapple Pastry</p>
+    </div>
+    <div>
+        <img height="50px" width="50px" src="https://cdn.pixabay.com/photo/2023/04/24/16/50/cake-7948556_640.jpg" alt="">
+        <p>Celebration </p>
+    </div>
+    <div>
+        <img height="50px" width="50px"  src="https://cdn.pixabay.com/photo/2016/11/23/14/37/baked-goods-1853261_640.jpg" alt="">
+        <p>Black Forest</p>
+    </div>
+    <div>
+        <img height="50px" width="50px" src="https://cdn.pixabay.com/photo/2017/09/19/08/52/pancake-2764589_640.jpg" alt="">
+        <p>Rasmali</p>
+    </div>
+</div>
+<div id="cake5">
+    <div id="grid11" >
+        <img height="100px" width="100px" src="https://cdn.pixabay.com/photo/2023/09/04/20/39/cake-8233676_1280.jpg" alt="">
+        <p>Red Velvet</p>
+    </div>
+    <div id="grid22">
+        <img height="100px" width="100px" src="https://cdn.pixabay.com/photo/2016/11/22/18/52/cake-1850011_640.jpg" alt="">
+        <p>Six Wonders</p>
+    </div>
+    <div id="grid33">
+        <img height="100px" width="100px" src="https://cdn.pixabay.com/photo/2017/01/11/11/33/cake-1971552_640.jpg" alt="">
+        <p>Fruit Forest</p>
+    </div>
+    <div id="grid44" >
+        <img height="100px" width="100px" src="https://cdn.pixabay.com/photo/2016/03/27/22/38/cake-1284548_640.jpg" alt="">
+        <p>Pure Chocolate</p>
+    </div>
+    <div id="grid55">
+        <img height="100px" width="100px" src="https://cdn.pixabay.com/photo/2021/05/24/13/15/cake-6279252_640.jpg" alt="">
+        <p>Pineapple Pastry</p>
+    </div>
+    <div id="grid66">
+        <img height="100px" width="100px" src="https://cdn.pixabay.com/photo/2023/04/24/16/50/cake-7948556_640.jpg" alt="">
+        <p>Celebration </p>
+    </div>
+    <div id="grid77">
+        <img height="100px" width="100px"  src="https://cdn.pixabay.com/photo/2016/11/23/14/37/baked-goods-1853261_640.jpg" alt="">
+        <p>Black Forest</p>
+    </div>
+   
+</div>
+</body>
+</html>
